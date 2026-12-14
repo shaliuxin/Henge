@@ -318,6 +318,31 @@
 "Installing needs a few more GB of free storage for the Mac's memory." = "安装需要更多可用存储空间来容纳 Mac 的内存。";
 "The restore failed. The log (Settings, or Documents/henge.log) says why." = "恢复失败。日志（“设置”或 Documents/henge.log）中有原因。";
 "The machine stopped during the restore (%@)." = "恢复过程中机器停止了（%@）。";
+
+/* ===== 上游 0.3.1：Mac 硬件身份 ===== */
+"Mac Hardware Identity" = "Mac 硬件身份";
+"Model Name" = "机型名称";
+"Model ID" = "机型标识符";
+"Board ID" = "主板标识符";
+"Processor / Chip" = "处理器 / 芯片";
+"Serial Number" = "序列号";
+"Board Serial (MLB)" = "主板序列号（MLB）";
+"Ethernet MAC (en0)" = "以太网 MAC（en0）";
+"ECID (Boot Signature)" = "ECID（启动签名）";
+"Regenerate Serial, MLB & MAC" = "重新生成序列号、MLB 和 MAC";
+"A Mac reports these instead of \"Apple Virtual Machine 1\", and Apple's servers read them as one machine. The ECID is left alone: it is the one the disk was installed under. Changes apply the next time this Mac starts." = "Mac 会报告这些信息，而不是“Apple Virtual Machine 1”，Apple 的服务器会将它们视为同一台机器。ECID 保持不变——它是安装磁盘时使用的那个。更改在下一次启动这台 Mac 时生效。";
+
+/* ===== 上游 0.3.1：Apple 账户兼容性 ===== */
+"Apple Account" = "Apple 账户";
+"Sign in to iCloud inside this Mac" = "在这台 Mac 中登录 iCloud";
+"On. Apple's account services see this Mac as a real Mac. May breach Apple's terms and put the account at risk." = "已开启。Apple 的账户服务会将这台 Mac 视为真机。这可能违反 Apple 条款并使账户面临风险。";
+"Off. iCloud, the App Store and Family Sharing will not sign in from inside this Mac." = "已关闭。无法在这台 Mac 中登录 iCloud、App Store 和家人共享。";
+"Changes apply the next time this Mac starts." = "更改在下一次启动这台 Mac 时生效。";
+"This can get your Apple Account banned" = "这可能导致你的 Apple 账户被封禁";
+"Apple Account compatibility" = "Apple 账户兼容性";
+"I understand, turn it on" = "我已了解，开启它";
+"Cancel" = "取消";
+"A Mac made by Henge reports itself to Apple as a virtual machine. Apple's account services refuse to sign in from one, so to use iCloud, the App Store or Family Sharing inside this Mac, Henge has to answer those services as if it were a real Mac.\n\nThat answer is a deliberate override of a signal macOS relies on. It is matched to three specific macOS versions and will stop working without warning on any other one.\n\nApple may treat this as a breach of the macOS and Apple Account terms and can suspend or permanently disable the Apple Account you sign in with. Do not use an account you cannot afford to lose.\n\nThis Mac keeps its own identity, generated from its own ECID. Nothing here reads or reuses this device's serial number, Apple Account, iCloud data or Keychain, so a lockout inside the Mac does not affect the Apple Account signed in on this %@." = "由 Henge 创建的 Mac 会向 Apple 报告自己是一台虚拟机。Apple 的账户服务拒绝从虚拟机登录，因此要在这台 Mac 中使用 iCloud、App Store 或家人共享，Henge 必须让这些服务以为它是一台真机。\n\n这一做法是有意覆盖 macOS 所依赖的一个信号。它只针对三个特定的 macOS 版本匹配，在其他任何版本上都会失效，且不会给出警告。\n\nApple 可能将其视为违反 macOS 和 Apple 账户条款，并暂停或永久停用你登录的 Apple 账户。请勿使用无法承受损失的账户。\n\n这台 Mac 保留自己的身份，由其自身的 ECID 生成。这里不会读取或复用本设备的序列号、Apple 账户、iCloud 数据或钥匙串，因此 Mac 内部的锁定不会影响在这台 %@ 上登录的 Apple 账户。";
 "Choose another file" = "选择其他文件";
 "Choose pairing file" = "选择配对文件";
 "Connect LocalDevVPN" = "连接 LocalDevVPN";
